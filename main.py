@@ -2,8 +2,9 @@
 """
 make.fun competition entry: u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef
 
-This script writes the entry line to /output/entry.txt.
-The entry line is exactly 117 characters (single line plus trailing newline).
+This script writes the entry line to /output/entry.txt for the make.fun
+bounty competition u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef.
+The entry line is a single line of 1-140 characters (plus trailing newline).
 """
 
 ENTRY_LINE = 'I got stuck in the washroom for twenty minutes trying to explain to my cat why the new bathmat was "for humans only."'
